@@ -22,9 +22,9 @@ body{
 }
 .search{
     display: flex;
-    justify-content: space-between;
+    /* justify-content: space-between; */
     align-items: center;
-    /* gap :px; */
+    gap :0.6rem;
 }
 .search input{
     outline: 0;
@@ -36,7 +36,7 @@ body{
     flex: 1;
     text-align: center;
     font-size: 1.2em ;
-    margin-right: 0.6rem;
+    
 }
 .search button{
     outline: 0;
@@ -46,6 +46,10 @@ body{
     width: 60px;
     border-radius: 50%;
     cursor: pointer;
+   flex-shrink: 0;
+   display: flex;
+   justify-content: center;
+   align-items: center;
 }
 .search button img{
     cursor: pointer;
@@ -80,6 +84,12 @@ body{
 .col{
     display: flex;
     gap: 8px;
+}
+.container1{
+    align-items: flex-start;
+}
+.container2{
+    align-items: flex-end;
 }
 .col img{
     width: 40px;
