@@ -24,18 +24,19 @@ body{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap :14px;
+    /* gap :px; */
 }
 .search input{
     outline: 0;
     border: 0;
-    background-color:var(--primary-color);
+    background-color: rgb(169, 245, 235);
     color: #1a1818;
     height: 60px;
     border-radius: 28px;
     flex: 1;
     text-align: center;
     font-size: 1.2em ;
+    margin-right: 0.6rem;
 }
 .search button{
     outline: 0;
@@ -43,7 +44,7 @@ body{
     background-color: rgb(169, 245, 235);
     height: 60px;
     width: 60px;
-    border-radius: 100%;
+    border-radius: 50%;
     cursor: pointer;
 }
 .search button img{
